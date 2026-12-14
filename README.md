@@ -23,6 +23,11 @@ This is the **main repository** of XMCP. Every other package needs this one.
 | [abap-xmcp-demo](https://github.com/abap-xmcp/abap-xmcp-demo) | `ZXMCP_DEMO` | Example servers |
 | [abap-xmcp-ktd](https://github.com/abap-xmcp/abap-xmcp-ktd) | `ZXMCP_KTD` | Knowledge Transfer Documents (planned) |
 
+## Getting started
+
+[docs/getting-started.md](docs/getting-started.md) goes from the installation to a first
+call: a server as one class, its registration, the address, and a request with `curl`.
+
 ## Installation
 
 Install the packages with [abapGit](https://abapgit.org), this one first. To reach a
